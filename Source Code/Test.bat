@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title Printf - Demo - www.thebateam.org
+Title Printf - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 
